@@ -1,0 +1,101 @@
+.main {
+    margin-top: 13vh;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+}
+
+.navbar {
+    width: 95%;
+    height: 5.3vh;
+    padding: 0.2em;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+}
+
+.back_btn{
+    /* border: 1px solid var(--bg-color); */
+    padding: 0.2em 1em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.2em;
+    justify-content: center;
+}
+
+.back_btn:hover{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.3em;
+    width: 80%;
+}
+
+.title{
+    font-size: 2.4em;
+    font-family: var(--text-family);
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.img{
+    width: 70%;
+    height: 65vh;
+}
+
+.desp{
+    width: 90%;
+    color: rgb(122, 122, 122);
+    line-height: 1.8em;
+}
+
+.input_div{
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.author{
+    display: flex;
+    gap: 0.3em;
+    font-size: 1.1em;
+}
+
+.like_comment{
+    display: flex;
+    gap: 1em;
+    width: 10em;
+    /* border: 1px solid black; */
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+}
+
+.icon{
+    color: red;
+    font-size: 1.4em;
+}
+
+.tags_value{
+    font-family: sans-serif;
+    border: 1px solid rgb(114, 114, 114);
+    padding: 0.2em 0.5em;
+    border-radius: 1.2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 100;
+}

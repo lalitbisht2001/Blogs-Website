@@ -1,0 +1,66 @@
+.main {
+    margin-top: 13vh;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    min-height: 87vh;
+    height: auto;
+    padding: 2em;
+}
+
+.input_div{
+    border: 1px solid rgb(97, 97, 97);
+    height: 8vh;
+    border-radius: 0.3em;
+    padding: 0.4em;
+}
+
+.input{
+    height: 100%;
+    width: 100%;
+    padding-left: 1em;
+    outline: none;
+    border: 1px solid grey;
+}
+.input::placeholder{
+    color: gray;
+}
+.users_div {
+    /* border: 1px solid black; */
+    width: 90%;
+    padding: 1em;
+}
+
+.box {
+    height: 38vh;
+    width: 25vh;
+    /* border: 1px solid var(--text-color); */
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px, rgb(209, 213, 219) 0px 0px 0px 1px inset;
+}
+
+.image_div {
+    height: 25vh;
+    width: 100%;
+}
+
+.img {
+    width: 100%;
+    height: 100%;
+}
+
+.name {
+    text-align: center;
+    margin-top: 0.4em;
+    height: 6.5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+
+.btn {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    width: 100%;
+    padding: 0.5em;
+    cursor: pointer;
+}

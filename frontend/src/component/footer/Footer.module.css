@@ -1,0 +1,75 @@
+.main {
+    width: 100%;
+    min-height: 29vh;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    height: 25vh;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.heading {
+    font-size: 1.6em;
+    font-weight: 500;
+    /* color: rgb(214, 214, 214); */
+}
+
+.box_div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+    /* color: white; */
+}
+
+.box_div p:hover {
+    cursor: pointer;
+    color: blue;
+}
+
+.bottom {
+    /* border: 1px solid white; */
+    height: 4.5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4em;
+    font-weight: 500;
+    /* color: whitesmoke; */
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+@media screen and (max-width: 508px) {
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .box {
+        /* border: 1px solid black; */
+        height: 21vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* justify-content: center; */
+        gap: 1em;
+    }
+
+    .bottom{
+        font-size: 1.1em;
+    }
+}

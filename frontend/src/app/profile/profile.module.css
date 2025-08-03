@@ -1,0 +1,215 @@
+.main {
+    margin-top: 13vh;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    min-height: calc(100vh - 13vh);
+    width: 100%;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    width: 95%;
+    margin: 1em 0em;
+}
+
+.image_div {
+    width: 100%;
+    height: 35vh;
+    position: relative;
+}
+
+.cover_image {
+    position: absolute;
+    top: 0%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-color: orangered;
+}
+
+.profile_image {
+    position: absolute;
+    bottom: -5em;
+    left: 1.5em;
+    width: 11em;
+    height: 11em;
+    border: 0.5em solid var(--bg-color);
+    border-radius: 50%;
+    background-color: orange;
+}
+
+.box_container {
+    margin-top: 4em;
+    /* border: 1px solid black; */
+    display: flex;
+}
+
+.about_div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+    width: 50%;
+    /* background-color: aliceblue; */
+}
+
+.box {
+    /* border : 1px solid black; */
+    display: flex;
+    gap: 0.4em;
+    height: 6vh;
+    align-items: center;
+}
+
+.name {
+    padding-left: 0.5em;
+    width: 25%;
+    font-size: 1.2em;
+    font-weight: 450;
+    color: var(--text-color);
+    /* border: 1px solid red; */
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.value {
+    color: rgb(170, 170, 170);
+    font-weight: 350;
+    width: 75%;
+    /* border: 1px solid red; */
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.bio_div {
+    width: 100%;
+    padding: 1.5em;
+    min-height: 30vh;
+    padding-left: 0.5em;
+    font-size: 1em;
+    font-weight: 100;
+    white-space: pre-wrap;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn_div {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    padding: 1.5em;
+}
+
+.details {
+    width: 100%;
+    height: 13vh;
+    border-radius: 0.3em;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-around;
+    padding: 1em 1em;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+}
+
+.number {
+    font-size: 1.9em;
+    font-weight: 600;
+}
+
+.details_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+    justify-content: center;
+}
+
+.detail_name {
+    font-weight: 400;
+}
+
+.edit_btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    height: 6vh;
+    background-color: var(--button-bg);
+    width: 70%;
+    color: var(--button-text);
+    cursor: pointer;
+}
+
+@media (max-width:865px) {
+    .box_container {
+        margin-top: 4em;
+        /* border: 1px solid black; */
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about_div {
+        display: flex;
+        gap: 0.4em;
+        width: 100%;
+        /* background-color: aliceblue; */
+    }
+
+    .btn_div {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+        padding: 1.5em;
+        /* border: 1px solid red; */
+    }
+
+    .name {
+        padding-left: 0.2em;
+        width: 25%;
+        font-size: 1.1em;
+        font-weight: 450;
+        color: var(--text-color);
+        /* border: 1px solid red; */
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    .image_div {
+        width: 100%;
+        height: 28vh;
+        position: relative;
+    }
+
+    .cover_image {
+        position: absolute;
+        top: 0%;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        background-color: orangered;
+    }
+
+    .profile_image {
+        position: absolute;
+        bottom: -4.5em;
+        left: 1.5em;
+        width: 8em;
+        height: 8em;
+        border: 0.5em solid var(--bg-color);
+        border-radius: 50%;
+        background-color: orange;
+    }
+}

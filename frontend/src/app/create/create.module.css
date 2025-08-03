@@ -1,0 +1,255 @@
+.main {
+    margin-top: 13vh;
+    width: 100%;
+    min-height: calc(100vh - 13vh);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--text-family);
+    padding-bottom: 1.5em;
+}
+
+.heading {
+    color: #ff5722;
+    font-size: var(--heading);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    width: 90%;
+    height: auto;
+    min-height: 60vh;
+    border: 1px solid white;
+    padding: 2em;
+    display: flex;
+    gap: 2em;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.image {
+    width: 50%;
+    height: 50vh;
+    border: 1px solid rgb(82, 82, 82);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+    font-size: 1.4em;
+}
+
+.uploadBox {
+    border: 2px solid rgb(68, 68, 68);
+    padding: 0.5em;
+    border-radius: 2em;
+    cursor: pointer;
+}
+
+.img {
+    width: 100%;
+    height: 100%;
+}
+
+.form_info_div {
+    border: 1px solid rgb(198, 198, 198);
+    width: 70%;
+    border-radius: 0.3em;
+}
+
+.input {
+    background-color: transparent;
+    padding-left: 0.8em;
+    height: 7vh;
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 1em;
+}
+
+.textarea {
+    /* border: 1px solid rgb(93, 93, 93); */
+    size: none;
+    width: 100%;
+    padding-left: 0.8em;
+    height: 30vh;
+    outline: none;
+    resize: none;
+}
+
+.select_div {
+    margin: 1em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.select {
+    background-color: var(--select-bg-color);
+    color: var(--select-text-color);
+    border: 0.1em solid rgb(169, 169, 169);
+    padding: 0.5em;
+    width: 15em;
+}
+
+.buttonGroup {
+    width: 100%;
+    display: flex;
+    gap: 3em;
+    padding: 1em;
+}
+
+.tagWrapper {
+    margin-top: 1rem;
+    position: relative;
+}
+
+.tag_input {
+    padding-left: 1em;
+    height: 6vh;
+    width: 100%;
+    outline: none;
+    border: none;
+}
+
+.suggestions {
+    position: absolute;
+    z-index: 10;
+    background: var(--bg-color);
+    border: 1px solid #ccc;
+    width: 100%;
+    max-height: 150px;
+    overflow-y: auto;
+    list-style: none;
+    padding: 0;
+    margin: 0.25rem 0 0;
+}
+
+.suggestionItem {
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.tags {
+    margin-top: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-left: 1em;
+}
+
+.tag {
+    background-color: var(--bg-color);
+    padding: 0.4em 0.8em;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid rgb(220, 220, 220);
+}
+
+.fileInput {
+    margin-top: 10px;
+}
+
+.draftBtn,
+.publishBtn {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border-radius: 5px;
+}
+
+.draftBtn:hover {
+    background-color: #555;
+}
+
+.publishBtn:hover {
+    background-color: green;
+}
+
+@media (max-width:1023px) {
+    .form {
+        box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+        width: 90%;
+        height: auto;
+        min-height: 60vh;
+        border: 1px solid white;
+        padding: 2em;
+        display: flex;
+        gap: 2em;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .image {
+        width: 70%;
+        height: 50vh;
+        border: 1px solid rgb(82, 82, 82);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-color);
+        font-size: 1.4em;
+    }
+
+    .form_info_div {
+        border: 1px solid rgb(198, 198, 198);
+        width: 98%;
+        border-radius: 0.3em;
+    }
+}
+
+@media (max-width:578px){
+    .select_div {
+        margin: 1em;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5em;
+        justify-content: space-between;
+    }
+    .select {
+        background-color: var(--select-bg-color);
+        color: var(--select-text-color);
+        border: 0.1em solid rgb(169, 169, 169);
+        padding: 0.5em;
+        width: 95%;
+    }
+    .heading {
+        color: #ff5722;
+        font-size: 2em;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        height: auto;
+        text-align: center;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .image {
+        width: 98%;
+        height: 50vh;
+        border: 1px solid rgb(82, 82, 82);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-color);
+        font-size: 1.4em;
+    }
+}
